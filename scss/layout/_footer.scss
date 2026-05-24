@@ -1,0 +1,79 @@
+@use '../abstractos/variables' as *;
+@use '../abstractos/mixins' as *;
+
+
+.footer {
+  width: 100%;
+  background: #abcc75;
+  border-radius: 24px 24px 0 0;
+  padding: 20px;
+}
+.footer-contenido {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);  align-items: center;
+  gap: 2rem;
+}
+.logo {
+  justify-self: start;
+  font-size: 30px;
+  font-weight: bold;
+  color: #1b5e20;
+}
+.info-contacto {
+  text-align: center;
+  color: #0c5914;
+  font-size: 15px;
+  p {
+    margin: 4px 0;
+    &::before {
+      margin-right: 5px;
+    }
+  }
+  p:nth-child(1)::before { content: "📍 "; }
+  p:nth-child(2)::before { content: "📞 "; }
+  p:nth-child(3)::before { content: "✉️ "; }
+}
+.redes {
+  margin-top: 10px;
+  @include flex-center;
+  gap: 1rem;
+  a {
+    font-size: 2rem;
+    color: #ddf45a;
+    @include transition;
+    @include hover-scale(1.2);
+  }
+}
+.mapa iframe {
+  width: 100%;
+  height: 200px;
+  border-radius: 16px;
+  border: none;
+}
+.mediosDePago {
+  @include flex-center(column);
+  gap: 15px;
+  h2 {
+    font-size: 1.5rem;
+    color: #1b5e20;
+    margin-bottom: 10px;
+  }
+  img {
+    width: 100px;
+    height: auto;
+    filter: drop-shadow($shadow-sm);
+    background: $blanco;
+    padding: 5px;
+    border-radius: 12px;
+    @include transition;
+    @include hover-scale(1.05);
+  }
+}
+.copy {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 0.7rem;
+  color: #e0f2e0;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 10px;
+}

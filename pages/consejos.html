@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plantas & Vida - Consejos</title>
+
+  <!-- ====== BOOTSTRAP (framework externo) ====== -->
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+  <!-- CSS Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ====== CSS PROPIO ====== -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark encabezado">
+      <div class="container">
+        <!-- Marca -->
+        <a class="navbar-brand" href="#">
+          <i class="bi bi-flower1"></i> Plantas & Vida
+        </a>
+
+        <!-- Botón hamburguesa para pantallas pequeñas -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menú colapsable -->
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Consejos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= CARRUSEL DE PROMOS ================= -->
+  <div id="carruselPromos" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1200">
+    <div class="carousel-inner text-center">
+      <div class="carousel-item active">
+        <p class="p-3">Respirá verde, viví mejor, conectá con lo natural</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">Cada planta es un pequeño paso hacia el bienestar</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">Descubrí el equilibrio perfecto entre hogar y naturaleza</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">Visitá nuestro catálogo</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">Te asesoramos sin cargo</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">HASTA 12 CUOTAS SIN INTERÉS | PROMOCIONES BANCARIAS !!!!!</p>
+      </div>
+    </div>
+
+    <!-- Flechas izquierda/derecha -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carruselPromos" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carruselPromos" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- ================= CONTENIDO PRINCIPAL ================= -->
+  <main>
+    <div class="contenedor-principal2">
+      <h1>🌿 Consejos para el cuidado de tus plantas</h1>
+
+      <div class="bloque-catalogo">
+        <h5>💧 Riego adecuado</h5>
+        <p>Evitá el exceso de agua. Cada planta tiene necesidades distintas, por lo que es importante conocer la frecuencia de riego.</p>
+      </div>
+
+      <div class="bloque-catalogo">
+        <h5>☀️ Luz solar</h5>
+        <p>Ubicá tus plantas según sus necesidades de luz. Algunas prefieren sombra, otras sol directo.</p>
+      </div>
+
+      <div class="bloque-catalogo">
+        <h5>🏺 Tipo de maceta</h5>
+        <p>Elegí macetas con buen drenaje para evitar acumulación de agua y proteger las raíces.</p>
+      </div>
+
+      <div class="bloque-catalogo">
+        <h5>🌱 Plantas para principiantes</h5>
+        <p>Las suculentas y cactus son ideales si estás empezando, ya que requieren poco mantenimiento.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-contenido">
+      <!-- Logo -->
+      <div class="logo">
+        <i class="bi bi-flower1"></i> Plantas & Vida
+      </div>
+
+      <!-- Contacto -->
+      <div class="info-contacto">
+        <p>Av. Siempre Verde 123, Morón</p>
+        <p>Tel: (011) 1234-5678</p>
+        <p>Email: info@plantasyvida.com</p>
+        <div class="redes">
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+
+      <!-- Mapa -->
+      <div class="mapa">
+        <iframe src="https://www.google.com/maps?q=Moron+Buenos+Aires&output=embed" loading="lazy"></iframe>
+      </div>
+
+      <!-- Medios de pago -->
+      <div class="mediosDePago">
+        <h2>Compras Online</h2>
+        <img src="../img/carrito.jpg" alt="Medios de Pago">
+      </div>
+    </div>
+
+    <p class="copy">© 2026 Plantas & Vida</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

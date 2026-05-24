@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plantas & Vida - Contacto</title>
+
+  <!-- ====== BOOTSTRAP (framework externo) ====== -->
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+  <!-- CSS Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ====== CSS PROPIO ====== -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark encabezado">
+      <div class="container">
+        <!-- Marca -->
+        <a class="navbar-brand" href="#">
+          <i class="bi bi-flower1"></i> Plantas & Vida
+        </a>
+
+        <!-- Botón hamburguesa para pantallas pequeñas -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menú colapsable -->
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="consejos.html">Consejos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= CONTENIDO PRINCIPAL ================= -->
+  <main>
+    <div class="contenedor-principal2">
+      <h1>Contacto</h1>
+
+      <!-- Grid de 2 columnas -->
+      <div class="fila" style="grid-template-columns: repeat(2, 1fr); gap: 30px;">
+
+        <!-- Columna izquierda: formulario -->
+        <div class="bloque-catalogo">
+          <h3>Escribinos</h3>
+          <form class="form-contacto" action="#" method="post">
+            <input type="text" name="nombre" placeholder="Tu nombre" required>
+            <input type="email" name="email" placeholder="tu@email.com" required>
+            <textarea name="mensaje" placeholder="Escribí tu consulta" required></textarea>
+            <button type="submit">Enviar mensaje</button>
+          </form>
+        </div>
+
+        <!-- Columna derecha: información adicional -->
+        <div class="bloque-catalogo">
+          <h3>📞 Otras vías</h3>
+          <div class="info-contacto-detalle">
+            <p><i class="bi bi-geo-alt-fill"></i> Av. Siempre Verde 123, Morón</p>
+            <p><i class="bi bi-telephone-fill"></i> (011) 1234-5678</p>
+            <p><i class="bi bi-envelope-fill"></i> info@plantasyvida.com</p>
+            <p><i class="bi bi-clock-fill"></i> Lunes a Viernes 9 a 18 hs</p>
+          </div>
+          <div class="redes-contacto">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-whatsapp"></i></a>
+          </div>
+          <hr>
+          <p><strong>Envíos a todo el país</strong> Consultá por promociones especiales.</p>
+          <!-- Mini mapa estático -->
+          <div class="mapa" style="margin-top: 15px;">
+            <iframe src="https://www.google.com/maps?q=Moron+Buenos+Aires&output=embed" style="width:100%; height:150px; border-radius:16px;"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-contenido">
+      <!-- Logo -->
+      <div class="logo">
+        <i class="bi bi-flower1"></i> Plantas & Vida
+      </div>
+
+      <!-- Contacto -->
+      <div class="info-contacto">
+        <p>Av. Siempre Verde 123, Morón</p>
+        <p>Tel: (011) 1234-5678</p>
+        <p>Email: info@plantasyvida.com</p>
+        <div class="redes">
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+
+      <!-- Mapa -->
+      <div class="mapa">
+        <iframe src="https://www.google.com/maps?q=Moron+Buenos+Aires&output=embed" loading="lazy"></iframe>
+      </div>
+
+      <!-- Medios de pago -->
+      <div class="mediosDePago">
+        <h2>Compras Online</h2>
+        <img src="../img/carrito.jpg" alt="Medios de Pago">
+      </div>
+    </div>
+
+    <p class="copy">© 2026 Plantas & Vida</p>
+  </footer>
+
+  <!-- Bootstrap JS (necesario para el botón hamburguesa) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,32 @@
+@use '../abstractos/variables' as *;
+.contenedor-principal {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+  align-items: start;
+}
+.contenedor-principal2 {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  h1 {
+    color: #2c5a2c;
+    margin-bottom: 30px;
+    font-size: 2rem;
+  }
+}
+.nosotros-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.nosotros {
+  padding: 60px 20px;
+  background-color: $verde-fondo-claro;
+}

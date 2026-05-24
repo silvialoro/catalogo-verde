@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plantas & Vida - Catálogo</title>
+
+  <!-- ====== BOOTSTRAP (framework externo) ====== -->
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+  <!-- CSS Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- ====== CSS PROPIO ====== -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark encabezado">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <i class="bi bi-flower1"></i> Plantas & Vida
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="consejos.html">Consejos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= CARRUSEL DE PROMOS ================= -->
+  <div id="carruselPromos" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1200">
+    <div class="carousel-inner text-center">
+      <div class="carousel-item active">
+        <p class="p-3">Respirá verde, viví mejor, conectá con lo natural</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">Cada planta es un pequeño paso hacia el bienestar</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">Descubrí el equilibrio perfecto entre hogar y naturaleza</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">Visitá nuestro catálogo</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">Te asesoramos sin cargo</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">HASTA 12 CUOTAS SIN INTERÉS | PROMOCIONES BANCARIAS !!!!!</p>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carruselPromos" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carruselPromos" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- ================= CONTENIDO PRINCIPAL ================= -->
+  <main>
+    <div class="contenedor-principal">
+      <!-- Columna izquierda: sidebars -->
+      <div class="contenedor-barraLaterales">
+        <aside class="barra-lateral1">
+          <h4>Selección</h4>
+          <ul>
+            <li><a href="#">Plantas de Interior</a></li>
+            <li><a href="#">Para el exterior</a></li>
+            <li><a href="#">Invernadero</a></li>
+            <li><a href="#">Macetas</a></li>
+            <li><a href="#">Huerta</a></li>
+            <li><a href="#">Cactáceas</a></li>
+          </ul>
+        </aside>
+
+        <aside class="barra-lateral2">
+          <h4>Ofertas</h4>
+          <div class="publicidad">
+            <div class="item-publicidad">
+              <img src="../img/publicidad1.jpg" alt="Abonos y Sustratos">
+              <p>Abonos y Sustratos</p>
+            </div>
+            <div class="item-publicidad">
+              <img src="../img/publicidad2.jpg" alt="Herramientas">
+              <p>Herramientas</p>
+            </div>
+            <div class="item-publicidad">
+              <img src="../img/publicidad3.jpg" alt="Ménsulas">
+              <p>Mensulas</p>
+            </div>
+            <div class="item-publicidad">
+              <img src="../img/publicidad4.jpg" alt="Guantes">
+              <p>Guantes</p>
+            </div>
+            <div class="item-publicidad">
+              <img src="../img/publicidad5.jpg" alt="Colgantes">
+              <p>Colgantes</p>
+            </div>
+          </div>
+        </aside>
+
+        <aside class="barra-lateral3">
+          <h4>Calendario de Cursos</h4>
+          <div class="curso-mes">Marzo</div>
+          <ul>
+            <li>Viverismo básico 5/3</li>
+            <li>Siembra de estación 12/3</li>
+          </ul>
+          <div class="curso-mes">Abril</div>
+          <ul>
+            <li>Frutales en maceta 9/4</li>
+          </ul>
+          <div class="curso-mes">Mayo</div>
+          <ul>
+            <li>Horticultura orgánica 7/5</li>
+            <li>Semillas: reproducción 14/5</li>
+          </ul>
+          <div class="curso-mes">Junio</div>
+          <ul>
+            <li>Injertos frutales 4/6</li>
+            <li>Control de plagas natural 11/6</li>
+          </ul>
+          <div class="curso-mes">Julio</div>
+          <ul>
+            <li>Poda de invierno en frutales 12/7</li>
+            <li>Preparación de sustratos caseros 19/7</li>
+          </ul>
+          <div class="curso-mes">Agosto</div>
+          <ul>
+            <li>Injertos de frutales (práctica) 2/8</li>
+            <li>Multiplicación por esquejes 9/8</li>
+          </ul>
+          <div class="curso-mes">Septiembre</div>
+          <ul>
+            <li>Siembra de primavera en almácigos 6/9</li>
+          </ul>
+          <div class="curso-mes">Octubre</div>
+          <ul>
+            <li>Abonos orgánicos y compostaje 11/10</li>
+          </ul>
+          <div class="curso-mes">Noviembre</div>
+          <ul>
+            <li>Reproducción de suculentas y cactus 8/11</li>
+            <li>Semillas híbridas vs. nativas 15/11</li>
+          </ul>
+          <div class="curso-mes">Diciembre</div>
+          <ul>
+            <li>Riego y protección ante el calor extremo 6/12</li>
+            <li>Cierre de año 20/12</li>
+          </ul>
+        </aside>
+      </div> <!-- fin .contenedor-barraLaterales -->
+
+      <!-- Columna derecha: contenido principal (galería) -->
+      <div class="contenido">
+        <!-- Plantas de Interior -->
+        <div class="bloque-catalogo">
+          <h2>Plantas de Interior</h2>
+          <div><button>Ver más</button></div>
+          <div class="fila">
+            <div class="galeria-item">
+              <img src="../img/interior1.jpg" alt="Planta de interior">
+              <h5>Buscar</h5>
+              <p>$1000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/interior2.jpg" alt="Planta de interior">
+              <h5>Nomeacuerdo</h5>
+              <p>$1000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/interior3.jpg" alt="Planta de interior">
+              <h5>Meacordé</h5>
+              <p>$1000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/interior4.jpg" alt="Planta de interior">
+              <h5>Meacordé</h5>
+              <p>$1000</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plantas de Exterior -->
+        <div class="bloque-catalogo">
+          <h2>Plantas de Exterior</h2>
+          <div><button>Ver más</button></div>
+          <div class="fila">
+            <div class="galeria-item">
+              <img src="../img/exterior1.jpg" alt="Planta de exterior">
+              <h5>Afuera</h5>
+              <p>$1000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/exterior2.jpg" alt="Planta de exterior">
+              <h5>Afuera</h5>
+              <p>$1000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/exterior3.jpg" alt="Planta de exterior">
+              <h5>Afuera</h5>
+              <p>$1000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/exterior4.jpg" alt="Planta de exterior">
+              <h5>Afuera</h5>
+              <p>$1000</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Invernadero -->
+        <div class="bloque-catalogo">
+          <h2>Invernadero</h2>
+          <div><button>Ver más</button></div>
+          <div class="fila">
+            <div class="galeria-item">
+              <img src="../img/invernadero1.jpg" alt="Planta de invernadero">
+              <h5>Nombre planta</h5>
+              <p>$1000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/invernadero2.jpg" alt="Planta de invernadero">
+              <h5>Nombre planta</h5>
+              <p>$1000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/invernadero3.jpg" alt="Planta de invernadero">
+              <h5>Nombre planta</h5>
+              <p>$1000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/invernadero4.jpg" alt="Planta de invernadero">
+              <h5>Nombre planta</h5>
+              <p>$1000</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Macetas -->
+        <div class="bloque-catalogo">
+          <h2>Macetas</h2>
+          <div><button>Ver más</button></div>
+          <div class="fila">
+            <div class="galeria-item">
+              <img src="../img/maceta1.jpg" alt="Maceta">
+              <h5>Nombre producto</h5>
+              <p>$0000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/maceta2.jpg" alt="Maceta">
+              <h5>Nombre producto</h5>
+              <p>$0000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/maceta3.jpg" alt="Maceta">
+              <h5>Nombre producto</h5>
+              <p>$0000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/maceta4.jpg" alt="Maceta">
+              <h5>Nombre producto</h5>
+              <p>$0000</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Huerta -->
+        <div class="bloque-catalogo">
+          <h2>Huerta</h2>
+          <div><button>Ver más</button></div>
+          <div class="fila">
+            <div class="galeria-item">
+              <img src="../img/huerta1.jpg" alt="Planta de huerta">
+              <h5>Nombre planta</h5>
+              <p>$0000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/huerta2.jpg" alt="Planta de huerta">
+              <h5>Nombre planta</h5>
+              <p>$0000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/huerta3.jpg" alt="Planta de huerta">
+              <h5>Nombre planta</h5>
+              <p>$0000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/huerta4.jpg" alt="Planta de huerta">
+              <h5>Nombre planta</h5>
+              <p>$0000</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Suculentas -->
+        <div class="bloque-catalogo">
+          <h2>Suculentas</h2>
+          <div><button>Ver más</button></div>
+          <div class="fila">
+            <div class="galeria-item">
+              <img src="../img/suculentas1.jpg" alt="Suculenta">
+              <h5>Nombre planta</h5>
+              <p>$0000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/suculentas2.jpg" alt="Suculenta">
+              <h5>Nombre planta</h5>
+              <p>$0000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/suculentas3.jpg" alt="Suculenta">
+              <h5>Nombre planta</h5>
+              <p>$0000</p>
+            </div>
+            <div class="galeria-item">
+              <img src="../img/suculentas4.jpg" alt="Suculenta">
+              <h5>Nombre planta</h5>
+              <p>$0000</p>
+            </div>
+          </div>
+        </div>
+      </div> <!-- fin .contenido -->
+    </div> <!-- fin .contenedor-principal -->
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-contenido">
+      <div class="logo">
+        <i class="bi bi-flower1"></i> Plantas & Vida
+      </div>
+      <div class="info-contacto">
+        <p>Av. Siempre Verde 123, Morón</p>
+        <p>Tel: (011) 1234-5678</p>
+        <p>Email: info@plantasyvida.com</p>
+        <div class="redes">
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+      <div class="mapa">
+        <iframe src="https://www.google.com/maps?q=Moron+Buenos+Aires&output=embed" loading="lazy"></iframe>
+      </div>
+      <div class="mediosDePago">
+        <h2>Compras Online</h2>
+        <img src="../img/carrito.jpg" alt="Medios de Pago">
+      </div>
+    </div>
+    <p class="copy">© 2026 Plantas & Vida</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

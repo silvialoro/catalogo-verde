@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plantas & Vida - Inicio</title>
+
+    <!-- ======  BOOTSTRAP (framework externo) ====== -->
+    <!-- Iconos -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"
+    />
+
+    <!-- CSS Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- ======  CSS PROPIO ====== -->
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <!-- =================  HEADER / NAVBAR ================= -->
+      <!-- Bootstrap + personalizado -->
+      <nav class="navbar navbar-expand-lg navbar-dark encabezado">
+        <!-- =========bootst   boot.responsive  boot.color  clase para mi css===-->
+
+        <div class="container">
+          <!--  Marca -->
+          <a class="navbar-brand" href="#">
+            <i class="bi bi-flower1"></i> Plantas & Vida
+
+            <!-----Icono de flor de bootstrap+ nombre del sitio -->
+          </a>
+
+          <!--  Botón hamburguesa - famoso ☰)  para pantallas pequeñas-->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- caja donde están los links del menú y que se despliega con ☰ -->
+          <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+              <!-- NAVEGACIÓN  boton del menu que me lleva a las páginas -->
+              <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+              <li class="nav-item">
+                <a class="nav-link" href="pages/nosotros.html">Nosotros</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pages/catalogo.html">Catálogo</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pages/consejos.html">Consejos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pages/contacto.html">Contacto</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- =================  CARRUSEL FUERA DEL HEADER ================= -->
+
+    <div
+      id="carruselPromos"
+      class="carousel slide"
+      data-bs-ride="carousel"
+      data-bs-interval="1200"
+    >
+      <div class="carousel-inner text-center">
+        <div class="carousel-item active">
+          <p class="p-3">Respirá verde, viví mejor, conectá con lo natural</p>
+        </div>
+
+        <div class="carousel-item">
+          <p class="p-3">Cada planta es un pequeño paso hacia el bienestar</p>
+        </div>
+
+        <div class="carousel-item">
+          <p class="p-3">
+            Descubrí el equilibrio perfecto entre hogar y naturaleza
+          </p>
+        </div>
+
+        <div class="carousel-item">
+          <p class="p-3">Visitá nuestro catálogo</p>
+        </div>
+
+        <div class="carousel-item">
+          <p class="p-3">Te asesoramos sin cargo</p>
+        </div>
+
+        <div class="carousel-item">
+          <p class="p-3">
+            HASTA 12 CUOTAS SIN INTERÉS | PROMOCIONES BANCARIAS !!!!!
+          </p>
+        </div>
+      </div>
+
+      <!-- flechas a izquierda y derecha icon es simbolo -->
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carruselPromos"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carruselPromos"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <!-- =================  CONTENIDO PRINCIPAL del index ================= -->
+    <div class="contenedor-principal">
+      <!-- ======  SIDEBAR ====== -->
+      <div class="contenedor-barraLaterales">
+        <aside class="barra-lateral1">
+          <h4>Elegí Tu Espacio</h4>
+
+          <ul>
+            <li><a href="#">Interior</a></li>
+            <li><a href="#">Exterior</a></li>
+          </ul>
+        </aside>
+
+        <aside class="barra-lateral2">
+          <h4>Categorías</h4>
+
+          <ul>
+            <li><a href="#">Accesorios</a></li>
+            <li><a href="#">Agroquímicos</a></li>
+            <li><a href="#">Herramientas</a></li>
+            <li><a href="#">Macetería</a></li>
+            <li><a href="#">Sustratos</a></li>
+            <li><a href="#">Semillas</a></li>
+            <li><a href="#">Plantas</a></li>
+            <li><a href="#">Regalos</a></li>
+            <li><a href="#">Ofertas</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </aside>
+
+        <aside class="barra-lateral3">
+          <h4>Capacitación</h4>
+
+          <ul>
+            <li><a href="#">Jardinería</a></li>
+            <li><a href="#">Producción </a></li>
+            <li><a href="#">Diseño </a></li>
+            <li><a href="#">Compostado </a></li>
+          </ul>
+        </aside>
+      </div>
+
+      <!-- ======  MAIN la pagina principal ====== -->
+      <main class="contenido">
+        <!--  BLOQUE 1 de la pagina  principal -->
+        <section class="bloque-virtudes">
+          <div class="fila">
+            <div class="texto">
+              <h2>Verde que transforma</h2>
+              <ul>
+                <li>
+                  Las plantas no solo embellecen tu hogar, sino que también
+                  mejoran tu bienestar
+                </li>
+                <li>Tu espacio, tus reglas, tus cultivos</li>
+                <li>Conectá con la naturaleza sin salir de casa</li>
+                <li>Cada maceta es un respiro, cada hoja un abrazo verde.</li>
+                <li>Transformá tu hogar en un oasis de vida y tranquilidad</li>
+              </ul>
+            </div>
+            <div class="imagen">
+              <img src="./img/arreglo.jpg" alt="Verde que transforma" />
+            </div>
+          </div>
+        </section>
+
+        <!--  BLOQUE 2  de la pagina  principal-->
+        <section class="bloque-beneficios">
+          <div class="fila">
+            <div class="texto">
+              <h2>Beneficios del verde en el hogar</h2>
+              <ul>
+                <li>
+                  Mejoran la calidad del aire: algunas plantas ayudan a filtrar
+                  toxinas y aumentan el oxígeno.
+                </li>
+                <li>
+                  Reducen el estrés y la ansiedad: el contacto visual con lo
+                  natural genera calma.
+                </li>
+                <li>
+                  Aumentan la concentración y productividad: especialmente en
+                  espacios de estudio o trabajo.
+                </li>
+                <li>
+                  Regulan la humedad del ambiente: ayudan a equilibrar el aire,
+                  sobre todo en interiores cerrados.
+                </li>
+                <li>
+                  Mejoran el estado de ánimo: las plantas tienen un efecto
+                  positivo en el bienestar emocional.
+                </li>
+                <li>
+                  Decoración natural y económica: aportan vida y estética sin
+                  necesidad de grandes gastos.
+                </li>
+                <li>
+                  Conexión con la naturaleza: algo importante si vivís en ciudad
+                  y tenés poco contacto con espacios verdes.
+                </li>
+              </ul>
+            </div>
+            <div class="imagenes">
+              <img src="./img/arq.jpg" alt="Beneficios del verde en el hogar" />
+              <img
+                src="./img/deco.jpg"
+                alt="Beneficios del verde en el hogar"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!--  BLOQUE 3  de la pagina  principal-->
+        <section class="bloque-galeria">
+          <div class="texto">
+            <h2>Galería de Imágenes</h2>
+            <div class="fila">
+              <div class="galeria-item">
+                <img src="img/interior3.jpg" alt="Plantas de interior" />
+                <span class="nombre-imagen">Interior</span>
+              </div>
+              <div class="galeria-item">
+                <img src="img/exterior4.jpg" alt="Plantas de exterior" />
+                <span class="nombre-imagen">Exterior</span>
+              </div>
+              <div class="galeria-item">
+                <img src="img/aromaticas.jpg" alt="Plantas aromáticas" />
+                <span class="nombre-imagen">Aromáticas</span>
+              </div>
+              <div class="galeria-item">
+                <img src="img/suculentas1.jpg" alt="Suculentas" />
+                <span class="nombre-imagen">Suculentas</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- =================  FOOTER  para todas las html ================= -->
+    <footer class="footer">
+      <div class="footer-contenido">
+        <!-- LOGO -->
+        <div class="logo"><i class="bi bi-flower1"></i> Plantas & Vida</div>
+
+        <!-- CONTACTO -->
+        <div class="info-contacto">
+          <p>Av. Siempre Verde 123, Morón</p>
+          <p>Tel: (011) 1234-5678</p>
+          <p>Email: info@plantasyvida.com</p>
+
+          <div class="redes">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+
+        <!-- MAPA -->
+        <div class="mapa">
+          <iframe
+            src="https://www.google.com/maps?q=Moron+Buenos+Aires&output=embed"
+            loading="lazy"
+          >
+          </iframe>
+        </div>
+
+        <div class="mediosDePago">
+          <h2>Compras Online</h2>
+          <img src="../img/carrito.jpg" alt="Medios de Pago" />
+        </div>
+      </div>
+
+      <p class="copy">© 2026 Plantas & Vida</p>
+    </footer>
+
+    <!-- == BOOTSTRAP JS (solo UNA vez) lo hace interactivo va antes de cerrar body ====== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+

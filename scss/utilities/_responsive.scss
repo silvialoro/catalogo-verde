@@ -1,0 +1,35 @@
+@use '../abstractos/mixins' as *;
+
+@include tablet {
+  .footer-contenido {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 1.5rem;
+  }
+  .logo, .info-contacto, .mapa, .mediosDePago {
+    justify-self: center;
+    text-align: center;
+  }
+  .redes {
+    justify-content: center;
+  }
+  .mediosDePago img {
+    width: 40px;
+  }
+  .bloque-galeria .fila,
+  .bloque-catalogo .fila {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .contenedor-principal {
+    grid-template-columns: 1fr;
+  }
+  .nosotros-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@include mobile {
+  .carousel-item p {
+    font-size: 0.9rem;
+    padding: 8px 20px;
+  }
+}

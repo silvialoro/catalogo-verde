@@ -1,0 +1,24 @@
+@use '../abstractos/variables' as *;
+@use '../abstractos/mixins' as *;
+.carruselPromos {
+  border-radius: 24px;
+  text-align: center;
+  padding: 10px;
+}
+.carousel-item p {
+  background-color: #38a90b;
+  color: #022702;
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  display: inline-block;
+  padding: 12px 60px;
+  border-radius: 48px;
+  @include sombra('sm');
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #2e7d32;
+  border-radius: 50%;
+  padding: 10px;
+}

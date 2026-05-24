@@ -1,0 +1,93 @@
+@use '../abstractos/variables' as *;
+@use '../abstractos/mixins' as *;
+
+.contenedor-barraLaterales {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.barra-lateral1,
+.barra-lateral2,
+.barra-lateral3 {
+  background-color: $crema;
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 5px solid $verde-oscuro;
+  border-right: 5px solid $verde-oscuro;
+  margin-bottom: 15px;
+  h4 {
+    color: #2c5a2c;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    border-left: 4px solid #3e7b23;
+    padding-left: 12px;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 35px;
+  }
+  li {
+    margin-bottom: 10px;
+  }
+  a {
+    display: block;
+    @include gradiente-verde;
+    color: $blanco;
+    padding: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    @include sombra('sm');
+    @include transition;
+    &:hover {
+      @include gradiente-verde(#1b4332, #2c7755);
+      transform: scale(1.05);
+      @include sombra('lg');
+    }
+  }
+}
+.barra-lateral2 .publicidad {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  .item-publicidad img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    border-radius: 10px;
+    @include transition;
+    @include hover-scale;
+  }
+}
+.barra-lateral3 {
+  .curso-mes {
+    font-weight: bold;
+    color: $verde-oscuro;
+    margin: 12px 0 5px;
+  }
+  ul {
+    margin: 0 0 10px;
+  }
+  li {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: #2c5a2c;
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    &::before {
+      content: "✓";
+      font-size: 0.8rem;
+      color: #3e7b23;
+    }
+  }
+  .btn-ver-todos {
+    display: block;
+    @include boton-verde($verde-boton, $verde-hover, 8px, 0);
+    text-align: center;
+    text-decoration: none;
+    margin-top: 10px;
+  }
+}
