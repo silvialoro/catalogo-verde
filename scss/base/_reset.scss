@@ -1,13 +1,28 @@
-@use '../abstractos/variables' as *;
-@use '../abstractos/mixins' as *; 
-*
-{
+@use './variables' as *;
+@use './mixins' as *;
+
+//===RESET GLOBAL===//
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
+
+//===ELEMENTOS BASE===//
 body {
-  margin: 0;
+  margin: 0;        // (redundante con el reset, pero se conserva)
   font-family: Arial, sans-serif;
   background-color: $amarillo-fondo;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+// ===COMPONENTES / UTILIDADES===//
+.imagenes {
+  display: flex;
+  gap: 10px;
 }

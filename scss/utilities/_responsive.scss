@@ -1,4 +1,4 @@
-@use '../abstractos/mixins' as *;
+@use '../base/mixins' as *;
 
 @include tablet {
   .footer-contenido {
@@ -26,7 +26,23 @@
   .nosotros-grid {
     grid-template-columns: 1fr;
   }
+  .bloque-virtudes .fila,
+  .bloque-beneficios .fila {
+    flex-direction: column;
+  }
+
+  .bloque-virtudes .imagen,
+  .bloque-beneficios .imagenes {
+    width: 100%;
+    order: 2;
+  }
+
+  .bloque-virtudes .texto,
+  .bloque-beneficios .texto {
+    order: 1;
+  }
 }
+
 @include mobile {
   .carousel-item p {
     font-size: 0.9rem;

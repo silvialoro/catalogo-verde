@@ -1,5 +1,5 @@
-@use 'variables' as *;
-// Sombras con niveles
+@use './variables' as *;
+
 @mixin sombra($nivel: 'md') {
   @if $nivel == 'sm' {
     box-shadow: $shadow-sm;
@@ -10,7 +10,6 @@
   }
 }
 
-// Botón verde
 @mixin boton-verde($bg: $verde-boton, $bg-hover: $verde-hover, $padding-y: 6px, $padding-x: 16px) {
   background-color: $bg;
   border: none;
@@ -26,12 +25,10 @@
   }
 }
 
-// Gradiente verde
 @mixin gradiente-verde($start: $verde-oscuro, $end: #36b663) {
   background: linear-gradient(135deg, $start, $end);
 }
 
-// Flex center
 @mixin flex-center($direction: row) {
   display: flex;
   justify-content: center;
@@ -39,7 +36,6 @@
   flex-direction: $direction;
 }
 
-// Hover escala
 @mixin hover-scale($scale: 1.02) {
   transition: transform $transition-normal;
   &:hover {
@@ -47,17 +43,23 @@
   }
 }
 
-// Transición genérica
 @mixin transition($property: all, $duration: $transition-normal) {
   transition: $property $duration;
 }
 
-// Media queries
+@mixin card {
+  background: $blanco;
+  border-radius: $radio;
+  padding: $espaciado-lg;
+  box-shadow: $shadow-md;
+}
+
 @mixin tablet {
   @media (max-width: $tablet) {
     @content;
   }
 }
+
 @mixin mobile {
   @media (max-width: $mobile) {
     @content;

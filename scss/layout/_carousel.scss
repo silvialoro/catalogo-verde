@@ -1,10 +1,16 @@
-@use '../abstractos/variables' as *;
-@use '../abstractos/mixins' as *;
+@use '../base/variables' as *;
+@use '../base/mixins' as *;
+
+//===CARRUSEL DE PROMOCIONES===//
+
 .carruselPromos {
   border-radius: 24px;
   text-align: center;
   padding: 10px;
 }
+
+//===TEXTO DENTRO DE CADA ÍTEM DEL CARRUSEL===//
+
 .carousel-item p {
   background-color: #38a90b;
   color: #022702;
@@ -16,6 +22,9 @@
   border-radius: 48px;
   @include sombra('sm');
 }
+
+//===CONTROLES DE NAVEGACIÓN (anterior/siguiente)===//
+
 .carousel-control-prev-icon,
 .carousel-control-next-icon {
   background-color: #2e7d32;

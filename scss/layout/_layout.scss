@@ -1,4 +1,8 @@
-@use '../abstractos/variables' as *;
+@use '../base/variables' as *;
+
+// ============================================
+// CONTENEDOR PRINCIPAL (con barra lateral)
+// ============================================
 .contenedor-principal {
   display: grid;
   grid-template-columns: 220px 1fr;
@@ -6,27 +10,88 @@
   padding: 20px;
   max-width: 1400px;
   margin: 0 auto;
-  align-items: start;
+  align-items: stretch;
 }
+.contenedor-barra-laterales,
+.contenido {
+  margin-top: 0;
+  padding-top: 0;
+}
+// ===CONTENEDOR PRINCIPAL 2 (con catálogo)===//
+
 .contenedor-principal2 {
-  max-width: 1200px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+
   h1 {
     color: #2c5a2c;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
     font-size: 2rem;
+    text-align: center;
+  }
+
+  .bloque-catalogo {
+    width: 100%;
+    background-color: $crema;
+    border-radius: 16px;
+    padding: 20px;
+    border-left: 5px solid $verde-oscuro;
+    border-right: 5px solid $verde-oscuro;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    h5 {
+      margin-bottom: 10px;
+      color: #2c5a2c;
+      font-size: 1.2rem;
+    }
+
+    p {
+      text-align: center;
+      line-height: 1.6;
+      max-width: 600px;
+    }
   }
 }
+
+// ============================================
+// NOSOTROS (grid y fondo)
+// ============================================
 .nosotros-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 30px;
-  align-items: center;
+  align-items: stretch;
   max-width: 1100px;
   margin: 0 auto;
 }
+
 .nosotros {
   padding: 60px 20px;
-  background-color: $verde-fondo-claro;
+  background-color: #dee46c;
 }
+.nosotros-img {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.nosotros-img img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s;
+  transition: transform 0.3s;
+}
+.nosotros-img img:hover {
+  transform: scale(1.02);
+}
+

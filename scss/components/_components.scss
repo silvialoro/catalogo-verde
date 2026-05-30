@@ -1,25 +1,19 @@
-@use '../abstractos/variables' as *;
-@use '../abstractos/mixins' as *;
-// Bloques principales (virtudes, beneficios, galería, nosotros-texto, catálogo)
+
+
 .bloque-virtudes,
 .bloque-beneficios,
 .bloque-galeria,
 .nosotros-texto,
 .bloque-catalogo {
-  background-color: $crema;
+  background-color: #e4e99c;
   border-radius: 24px;
   padding: 20px;
   margin-bottom: 30px;
-  border-left: 5px solid $verde-oscuro;
-  border-right: 5px solid $verde-oscuro;
-  @include sombra('md');
-  color: #2c5a2c;
-  @include transition;
-  line-height: 1.5;
-  &:hover {
-    transform: translateY(-3px);
-  }
+  border-left: 5px solid #2c7755;
+  border-right: 5px solid #2c7755;
+  padding-bottom: 35px;
 }
+
 .bloque-virtudes h2,
 .bloque-beneficios h2,
 .bloque-galeria h2 {
@@ -30,25 +24,35 @@
   margin-bottom: 20px;
   margin-top: 0;
 }
+
+.nosotros h2 {
+  text-align: center;
+  border-left: none;
+  padding-left: 0;
+}
+
 .bloque-virtudes ul,
 .bloque-beneficios ul {
   list-style: none;
   padding-left: 0;
 }
+
 .bloque-virtudes li,
 .bloque-beneficios li {
   margin-bottom: 12px;
   padding-left: 28px;
   position: relative;
   font-size: 1.1rem;
-  &::before {
-    content: "✓";
-    color: #6fbf4c;
-    position: absolute;
-    left: 0;
-    top: 0;
-  }
 }
+.bloque-virtudes li::before,
+.bloque-beneficios li::before {
+  content: "✓";
+  color: #6fbf4c;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
 .bloque-virtudes .fila,
 .bloque-beneficios .fila {
   display: flex;
@@ -56,130 +60,258 @@
   align-items: center;
   flex-wrap: wrap;
 }
+
 .bloque-virtudes .texto,
 .bloque-beneficios .texto {
   flex: 2;
 }
+
 .bloque-virtudes .imagen,
 .bloque-beneficios .imagenes {
   flex: 1;
 }
+
 .bloque-virtudes .imagen img,
 .bloque-beneficios .imagenes img {
   width: 100%;
-  height: auto;
+  height: 100%;
   border-radius: 20px;
-  @include sombra('sm');
-  @include transition;
-  @include hover-scale(1.02);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s;
+  transition: transform 0.3s;
 }
-.nosotros-img {
+.bloque-virtudes .imagen img:hover,
+.bloque-beneficios .imagenes img:hover {
+  transform: scale(1.02);
+}
+
+.bloque-beneficios .imagenes {
   display: flex;
   flex-direction: column;
-  gap: 15px;
-  flex: 1;
-  img {
-    width: 100%;
-    height: auto;
-    border-radius: 12px;
-    object-fit: cover;
-    @include transition;
-    @include hover-scale(1.02);
-  }
+  gap: 30px;
 }
+
+.bloque-beneficios .imagenes img {
+  width: 100%;
+  height: auto;
+  max-width: 500px;
+}
+
+
 .bloque-galeria .fila {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
 }
+
 .galeria-item {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 20px;
-    @include sombra('sm');
-    @include transition;
-    @include hover-scale(1.02);
-  }
-  .nombre-imagen {
-    display: block;
-    margin-top: 8px;
-    font-size: 0.85rem;
-    color: #2c5a2c;
-  }
 }
-.bloque-catalogo {
-  .fila {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-  }
-  .galeria-item {
-    img {
-      aspect-ratio: 1 / 1;
-      @include hover-scale(1.02);
-    }
-    h5 {
-      margin-top: 8px;
-      margin-bottom: 4px;
-      font-size: 1rem;
-    }
-    p {
-      font-size: 0.9rem;
-      font-weight: bold;
-      margin-top: 0;
-    }
-  }
-  button {
-    @include boton-verde;
-    margin-bottom: 16px;
-  }
+.galeria-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s;
+  transition: transform 0.3s;
 }
-.form-contacto {
-  input, textarea {
-    width: 100%;
-    padding: 10px;
-    margin-bottom: 15px;
-    border: 1px solid $verde-oscuro;
-    border-radius: 16px;
-    background-color: #fef9e6;
-    font-family: inherit;
-    font-size: 1rem;
-  }
-  textarea {
-    resize: vertical;
-    min-height: 100px;
-  }
-  button {
-    @include boton-verde;
-  }
+.galeria-item img:hover {
+  transform: scale(1.02);
 }
-.info-contacto-detalle {
-  p {
-    margin: 10px 0;
-    @include flex-center(row);
-    gap: 10px;
-    justify-content: flex-start;
-  }
-  i {
-    font-size: 1.3rem;
-    color: $verde-oscuro;
-    width: 30px;
-  }
+.galeria-item .nombre-imagen {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: #2c5a2c;
 }
-.redes-contacto {
+
+.bloque-catalogo .fila {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.bloque-catalogo .galeria-item img {
+  aspect-ratio: 1/1;
+  transition: transform 0.3s;
+}
+.bloque-catalogo .galeria-item img:hover {
+  transform: scale(1.02);
+}
+.bloque-catalogo .galeria-item h5 {
+  margin-top: 8px;
+  margin-bottom: 4px;
+  font-size: 1rem;
+}
+.bloque-catalogo .galeria-item p {
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-top: 0;
+}
+.bloque-catalogo button {
+  background-color: #2c7755;
+  border: none;
+  color: #ffffff;
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+.bloque-catalogo button:hover {
+  background-color: #1f5540;
+  transform: scale(1.02);
+}
+.bloque-catalogo button {
+  margin-bottom: 16px;
+}
+
+.contacto-grid {
+  display: flex;
+  gap: 2rem;
+  align-items: stretch;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
   margin-top: 20px;
-  @include flex-center(row);
-  gap: 15px;
-  a {
-    font-size: 1.8rem;
-    color: $verde-oscuro;
-    @include transition;
-    @include hover-scale(1.1);
-  }
+}
+
+.contacto-form {
+  flex: 1;                           // formulario 1 parte
+  background: #5aad1a;               // fondo verde claro
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(99, 176, 26, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.contacto-form h3 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  color: #2c5a2c;
+  font-weight: bold;
+}
+
+.contacto-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  flex: 1;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+  padding: 0.75rem;
+  border: 1px solid #f3e492;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: inherit;
+  background: rgb(227, 213, 134);
+}
+
+.contacto-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.contacto-form button {
+  background: #2c7755;
+  color: rgb(203, 185, 116);
+  border: none;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.contacto-form button:hover {
+  background: #1f5540;
+  transform: scale(1.02);
+}
+
+.contacto-imagen {
+  flex: 1;         // imagen 2 partes (más ancha)
+  display: flex;
+  min-height: 400px;
+}
+
+.contacto-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.contacto-imagen img:hover {
+  transform: scale(1.02);
+}
+
+// BARRA FRASE
+.barra-frase {
+  background: #2c7755;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+.barra-frase h2 {
+  margin: 0;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  line-height: 1.4;
+}
+
+// BARRA DE MEDIOS DE PAGO (segunda versión, más completa)
+.barra-medios {
+  text-align: center;
+  margin-top: 3rem;
+  margin-bottom: 2rem;
+}
+
+.barra-medios h5 {
+  color: #2c7755;
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.medios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, auto));
+  gap: 1.5rem;
+  justify-content: center;
+  align-items: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.medios-grid img {
+  background: white;
+  padding: 0.8rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.25s ease;
+  max-width: 100px;
+  max-height: 60px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: grayscale(20%);
+}
+
+.medios-grid img:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+  filter: grayscale(0%);
 }

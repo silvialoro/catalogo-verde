@@ -1,42 +1,55 @@
-@use '../abstractos/variables' as *;
-@use '../abstractos/mixins' as *;
+@use '../base/variables' as *;
+@use '../base/mixins' as *;
 
-
+//===FOOTER PRINCIPAL===//
 .footer {
   width: 100%;
   background: #abcc75;
   border-radius: 24px 24px 0 0;
   padding: 20px;
 }
+
+//===CONTENEDOR GRID DEL FOOTER===//
 .footer-contenido {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);  align-items: center;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
   gap: 2rem;
 }
+
+//===LOGO===//
 .logo {
   justify-self: start;
   font-size: 30px;
   font-weight: bold;
   color: #1b5e20;
 }
+
+//===INFORMACIÓN DE CONTACTO===//
 .info-contacto {
   text-align: center;
   color: #0c5914;
   font-size: 15px;
+
   p {
     margin: 4px 0;
+
     &::before {
       margin-right: 5px;
     }
   }
+
   p:nth-child(1)::before { content: "📍 "; }
   p:nth-child(2)::before { content: "📞 "; }
   p:nth-child(3)::before { content: "✉️ "; }
 }
+
+//===REDES SOCIALES===//
 .redes {
   margin-top: 10px;
   @include flex-center;
   gap: 1rem;
+
   a {
     font-size: 2rem;
     color: #ddf45a;
@@ -44,20 +57,26 @@
     @include hover-scale(1.2);
   }
 }
+
+//===MAPA EMBEBIDO===//
 .mapa iframe {
   width: 100%;
   height: 200px;
   border-radius: 16px;
   border: none;
 }
+
+//===MEDIOS DE PAGO===//
 .mediosDePago {
   @include flex-center(column);
   gap: 15px;
+
   h2 {
     font-size: 1.5rem;
     color: #1b5e20;
     margin-bottom: 10px;
   }
+
   img {
     width: 100px;
     height: auto;
@@ -69,11 +88,13 @@
     @include hover-scale(1.05);
   }
 }
+
+//===COPYRIGHT===//
 .copy {
   text-align: center;
   margin-top: 15px;
-  font-size: 0.7rem;
-  color: #e0f2e0;
+  font-size: 0.90rem;
+  color: #000d00;
   border-top: 1px solid rgba(255, 255, 255, 0.3);
   padding-top: 10px;
 }

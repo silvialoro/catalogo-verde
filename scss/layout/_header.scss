@@ -1,9 +1,12 @@
-@use '../abstractos/variables' as *;
-@use '../abstractos/mixins' as *;
+@use '../base/variables' as *;
+@use '../base/mixins' as *;
+
+//===ENCABEZADO / NAVBAR===//
 
 .encabezado {
   background-color: darkgreen;
   @include sombra('sm');
+
   .navbar-brand {
     color: $verde-claro;
     font-size: 2.2rem;
@@ -12,14 +15,17 @@
     letter-spacing: 1px;
     display: inline-block;
   }
+
   .nav-link {
     color: $verde-claro;
     @include transition;
     position: relative;
+
     &:hover {
       color: $amarillo-brillante;
       transform: scale(1.08);
     }
+
     &::after {
       content: "";
       position: absolute;
@@ -30,6 +36,7 @@
       background: $amarillo-brillante;
       @include transition(width);
     }
+
     &:hover::after {
       width: 100%;
     }

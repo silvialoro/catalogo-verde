@@ -1,0 +1,52 @@
+//===COLORES PRINCIPALES===//
+
+$verde-oscuro: #2c7755;
+$verde-boton: #2c7755;
+$verde-hover: #1f5540;
+$verde-claro: #7ce0a1;
+$verde-fondo-claro: #dee46c;
+
+$amarillo-fondo: #e6d568;
+$crema: #e4e99c;
+$amarillo-brillante: yellow;
+
+$blanco: #ffffff;
+$negro-suave: #333;
+
+//===VARIABLES BASE (SEMÁNTICAS)===//
+
+$color-primario: $verde-oscuro;
+$color-secundario: $verde-hover;
+$color-fondo: #f5f5f5;
+
+$texto: $negro-suave;
+
+//===ESPACIADO===//
+
+$espaciado-sm: 0.5rem;
+$espaciado-md: 1rem;
+$espaciado-lg: 2rem;
+
+//===TIPOGRAFÍA===//
+
+$font-family-base: Arial, sans-serif;
+
+//===ANCHOS DE PANTALLAS===//
+
+$tablet: 768px;
+$mobile: 480px;
+
+//===BORDES DE RADIO===//
+
+$radio: 12px;
+
+//===SOMBRAS DE LOS MOVIMIENTOS===//
+
+$shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.1);
+$shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+//===TRANSICIONES DEL CURSOR==//
+
+$transition-fast: 0.2s;
+$transition-normal: 0.3s;

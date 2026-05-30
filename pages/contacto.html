@@ -46,49 +46,87 @@
     </nav>
   </header>
 
-  <!-- ================= CONTENIDO PRINCIPAL ================= -->
-  <main>
-    <div class="contenedor-principal2">
-      <h1>Contacto</h1>
-
-      <!-- Grid de 2 columnas -->
-      <div class="fila" style="grid-template-columns: repeat(2, 1fr); gap: 30px;">
-
-        <!-- Columna izquierda: formulario -->
-        <div class="bloque-catalogo">
-          <h3>Escribinos</h3>
-          <form class="form-contacto" action="#" method="post">
-            <input type="text" name="nombre" placeholder="Tu nombre" required>
-            <input type="email" name="email" placeholder="tu@email.com" required>
-            <textarea name="mensaje" placeholder="Escribí tu consulta" required></textarea>
-            <button type="submit">Enviar mensaje</button>
-          </form>
-        </div>
-
-        <!-- Columna derecha: información adicional -->
-        <div class="bloque-catalogo">
-          <h3>📞 Otras vías</h3>
-          <div class="info-contacto-detalle">
-            <p><i class="bi bi-geo-alt-fill"></i> Av. Siempre Verde 123, Morón</p>
-            <p><i class="bi bi-telephone-fill"></i> (011) 1234-5678</p>
-            <p><i class="bi bi-envelope-fill"></i> info@plantasyvida.com</p>
-            <p><i class="bi bi-clock-fill"></i> Lunes a Viernes 9 a 18 hs</p>
-          </div>
-          <div class="redes-contacto">
-            <a href="#"><i class="bi bi-instagram"></i></a>
-            <a href="#"><i class="bi bi-facebook"></i></a>
-            <a href="#"><i class="bi bi-whatsapp"></i></a>
-          </div>
-          <hr>
-          <p><strong>Envíos a todo el país</strong> Consultá por promociones especiales.</p>
-          <!-- Mini mapa estático -->
-          <div class="mapa" style="margin-top: 15px;">
-            <iframe src="https://www.google.com/maps?q=Moron+Buenos+Aires&output=embed" style="width:100%; height:150px; border-radius:16px;"></iframe>
-          </div>
-        </div>
+  <div id="carruselPromos" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500">
+    <div class="carousel-inner text-center">
+      <div class="carousel-item active">
+        <p class="p-3">"Somos un vivero con alma verde"</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">"Más de 10 años cultivando bienestar"</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">"Cada planta que llevás, la cuidamos desde semilla"</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">"Compromiso con la naturaleza y vos"</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">"Llevamos la naturaleza a tu hogar o proyecto"</p>
+      </div>
+      <div class="carousel-item">
+        <p class="p-3">"Visitanos de Lunes a Sábado de 9 a 18 hs"</p>
       </div>
     </div>
-  </main>
+
+    <!-- Flechas izquierda/derecha -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carruselPromos" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carruselPromos" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- ================= CONTENIDO PRINCIPAL ================= -->
+ <main>
+
+  <!-- BARRA SUPERIOR -->
+  <div class="barra-frase">
+    <h2>“Hablemos de plantas, ideas y crecimiento: crezcamos juntos”</h2>
+  </div>
+
+  <!-- GRID CONTACTO -->
+  <section class="contacto-grid">
+
+    <div class="contacto-form">
+  <h3>Escribinos</h3>
+
+  <form id="formContacto">
+    <input type="text" id="nombre" placeholder="Tu nombre">
+    <input type="email" id="email" placeholder="tu@email.com">
+    <textarea id="consulta" placeholder="Escribí tu consulta"></textarea>
+    <button type="button" onclick="validarYEnviar()">Enviar mensaje</button>
+  </form>
+
+  <div id="mensajeGracias" style="display: none; background: #2c7755; color: white; padding: 12px; border-radius: 12px; margin-top: 20px; text-align: center; font-weight: bold;">
+    ✅ A la brevedad nos pondremos en contacto. ¡Gracias!
+  </div>
+</div>
+
+    <div class="contacto-imagen">
+      <img src="../img/catalogo-planta.jpg" alt="Planta decorativa">
+    </div>
+
+  </section>
+
+  <!-- BARRA INFERIOR -->
+  <!-- BARRA INFERIOR -->
+<div class="barra-medios">
+  <h5>Medios de pago</h5>
+  <div class="medios-grid">
+    <!-- Tarjetas de crédito -->
+    <img src="../img/visa.png" alt="Visa">
+    <img src="../img/mastercard.png" alt="Mastercard">
+    <img src="../img/naranja.png" alt="Naranja X">
+    <!-- Billeteras virtuales -->
+    <img src="../img/mp.png" alt="Mercado Pago">
+    <img src="../img/uala.png" alt="Ualá">
+    <img src="../img/modo.png" alt="MODO">
+    <img src="../img/ctadni.jpg" alt="Cuenta DNI">
+    <!-- ... -->
+  </div>
+</div>
+</main>
 
   <!-- ================= FOOTER ================= -->
   <footer class="footer">
@@ -121,12 +159,44 @@
       </div>
     </div>
 
-    <p class="copy">© 2026 Plantas & Vida</p>
+    <p class="copy">Copyright © 2026 Todos los derechos reservados</p>
   </footer>
 
   <!-- Bootstrap JS (necesario para el botón hamburguesa) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  function validarYEnviar() {
+    // Obtener los valores de los campos
+    const nombre = document.getElementById('nombre').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const consulta = document.getElementById('consulta').value.trim();
 
+    // Verificar que todos los campos estén completos
+    if (nombre === '') {
+      alert('Por favor, completá tu nombre.');
+      return;
+    }
+    if (email === '') {
+      alert('Por favor, completá tu email.');
+      return;
+    }
+    if (consulta === '') {
+      alert('Por favor, escribí tu consulta.');
+      return;
+    }
+
+    // Si todo está bien, mostrar el mensaje de agradecimiento
+    document.getElementById('mensajeGracias').style.display = 'block';
+
+    // Opcional: limpiar el formulario después de enviar
+    document.getElementById('formContacto').reset();
+
+    // Opcional: ocultar el mensaje después de 5 segundos
+    setTimeout(function() {
+      document.getElementById('mensajeGracias').style.display = 'none';
+    }, 5000);
+  }
+</script>
 </body>
 
 </html>

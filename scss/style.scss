@@ -1,19 +1,25 @@
-// 1. Abstracts
-@use 'abstractos/variables';
-@use 'abstractos/mixins';
-
-// 2. Base
+// ============================================
+// 1. BASE
+// ============================================
+@use 'base/variables' as *;
+@use 'base/mixins' as *;
 @use 'base/reset';
 
-// 3. Layout
+// ============================================
+// 2. LAYOUT
+// ============================================
 @use 'layout/header';
 @use 'layout/carousel';
 @use 'layout/layout';
 @use 'layout/sidebar';
 @use 'layout/footer';
 
-// 4. Components
+// ============================================
+// 3. COMPONENTS
+// ============================================
 @use 'components/components';
 
-// 5. Utilities (responsive)
+// ============================================
+// 4. UTILITIES (responsive)
+// ============================================
 @use 'utilities/responsive';

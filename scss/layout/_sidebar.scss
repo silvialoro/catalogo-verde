@@ -1,11 +1,14 @@
-@use '../abstractos/variables' as *;
-@use '../abstractos/mixins' as *;
+@use '../base/variables' as *;
+@use '../base/mixins' as *;
 
-.contenedor-barraLaterales {
+//===CONTENEDOR DE BARRAS LATERALES===//
+.contenedor-barra-laterales {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  height: 100%;
 }
+
+//===BARRA LATERAL 1, 2, 3===//
 .barra-lateral1,
 .barra-lateral2,
 .barra-lateral3 {
@@ -15,6 +18,7 @@
   border-left: 5px solid $verde-oscuro;
   border-right: 5px solid $verde-oscuro;
   margin-bottom: 15px;
+
   h4 {
     color: #2c5a2c;
     font-size: 1.3rem;
@@ -22,14 +26,17 @@
     border-left: 4px solid #3e7b23;
     padding-left: 12px;
   }
+
   ul {
     list-style: none;
     padding: 0;
     margin-top: 35px;
   }
+
   li {
     margin-bottom: 10px;
   }
+
   a {
     display: block;
     @include gradiente-verde;
@@ -41,6 +48,7 @@
     font-weight: bold;
     @include sombra('sm');
     @include transition;
+
     &:hover {
       @include gradiente-verde(#1b4332, #2c7755);
       transform: scale(1.05);
@@ -48,28 +56,58 @@
     }
   }
 }
+
+//===BARRA LATERAL 2 (PUBLICIDAD)===//
 .barra-lateral2 .publicidad {
   display: flex;
   flex-direction: column;
   gap: 15px;
+  text-align: center;
+
+  .item-publicidad {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 12px;
+    border-radius: 16px;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.5);
+      transform: scale(1.01);
+    }
+  }
+
   .item-publicidad img {
     width: 100%;
-    max-width: 200px;
+    max-width: 180px;
     height: auto;
-    border-radius: 10px;
+    display: block;
+    margin: 0 auto 10px auto;
+    border-radius: 16px;
     @include transition;
     @include hover-scale;
   }
+
+  .item-publicidad p {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #2c5a2c;
+    margin-top: 8px;
+    line-height: 1.4;
+  }
 }
+
+//===BARRA LATERAL 3 (CURSOS)===//
 .barra-lateral3 {
   .curso-mes {
     font-weight: bold;
     color: $verde-oscuro;
     margin: 12px 0 5px;
   }
+
   ul {
     margin: 0 0 10px;
   }
+
   li {
     margin-bottom: 8px;
     font-size: 0.9rem;
@@ -77,17 +115,20 @@
     display: flex;
     align-items: baseline;
     gap: 6px;
+
     &::before {
       content: "✓";
       font-size: 0.8rem;
       color: #3e7b23;
     }
   }
-  .btn-ver-todos {
-    display: block;
-    @include boton-verde($verde-boton, $verde-hover, 8px, 0);
-    text-align: center;
-    text-decoration: none;
-    margin-top: 10px;
-  }
+}
+
+//===BOTÓN VER TODOS===//
+.btn-ver-todos {
+  display: block;
+  @include boton-verde($verde-boton, $verde-hover, 8px, 0);
+  text-align: center;
+  text-decoration: none;
+  margin-top: 10px;
 }
