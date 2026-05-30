@@ -41,6 +41,14 @@
   .bloque-beneficios .texto {
     order: 1;
   }
+  .contacto-grid {
+    flex-direction: column;
+  }
+
+  .contacto-imagen {
+    min-height: auto;
+    margin-top: 1rem;
+  } 
 }
 
 @include mobile {
